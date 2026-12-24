@@ -22,7 +22,7 @@ public Plugin myinfo =
 	name = "[ZR] Decapitation",
 	author = "ire.",
 	description = "Remove head or legs from a player model",
-	version = "1.0.4"
+	version = "1.0.5"
 };
 
 public void OnPluginStart()
